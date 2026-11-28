@@ -1715,6 +1715,79 @@ enum HairStyles implements PropertyItem {
 </g>
 </g>
 """),
+  MessyBun("""
+<g id="Top" stroke-width="1" fill-rule="evenodd"><g id="HairStyles/MessyBun"><defs>
+<path d="M112,20 C104,14 96,13 88,16 C96,17 101,20 106,27 Z M160,14 C166,8 174,6 182,8 C177,10 172,15 167,21 Z M134,8 C131,5 127,5 122,6 C126,8 128,11 128,14 Z M162,31 C170,31 177,35 181,41 C175,38 169,37 162,36 Z" id="am-path-messybun-0" fill-rule="nonzero"></path>
+<linearGradient id="am-shade-messybun-0" x1="0" y1="0" x2="0" y2="1"><stop offset="0.35" stop-color="#000000" stop-opacity="0"></stop><stop offset="1" stop-color="#000000" stop-opacity="0.22"></stop></linearGradient>
+</defs>
+<mask id="am-mask-messybun-0" fill="white">
+<use xlink:href="#am-path-messybun-0"></use>
+</mask>
+<g id="$TO_REPLACE_WITH_HAIRS_COLOR_NAME" mask="url(#am-mask-messybun-0)" fill="$TO_REPLACE_WITH_HAIRS_COLOR">
+<g transform="translate(0.000000, 0.000000)" id="Color">
+<rect x="0" y="0" width="264" height="280"></rect>
+</g>
+</g>
+<g mask="url(#am-mask-messybun-0)"></g>
+<defs>
+<path d="M111,28 A26,13 0 1,1 163,28 A26,13 0 1,1 111,28 Z M105,22 A15,12 0 1,1 135,22 A15,12 0 1,1 105,22 Z M139,21 A15,12 0 1,1 169,21 A15,12 0 1,1 139,21 Z M117,14 A13,9 0 1,1 143,14 A13,9 0 1,1 117,14 Z M135,13 A12,8 0 1,1 159,13 A12,8 0 1,1 135,13 Z" id="am-path-messybun-1" fill-rule="nonzero"></path>
+<linearGradient id="am-shade-messybun-1" x1="0" y1="0" x2="0" y2="1"><stop offset="0.35" stop-color="#000000" stop-opacity="0"></stop><stop offset="1" stop-color="#000000" stop-opacity="0.22"></stop></linearGradient>
+</defs>
+<mask id="am-mask-messybun-1" fill="white">
+<use xlink:href="#am-path-messybun-1"></use>
+</mask>
+<g id="$TO_REPLACE_WITH_HAIRS_COLOR_NAME" mask="url(#am-mask-messybun-1)" fill="$TO_REPLACE_WITH_HAIRS_COLOR">
+<g transform="translate(0.000000, 0.000000)" id="Color">
+<rect x="0" y="0" width="264" height="280"></rect>
+</g>
+</g>
+<use xlink:href="#am-path-messybun-1" fill="url(#am-shade-messybun-1)"></use>
+<g mask="url(#am-mask-messybun-1)"><ellipse cx="124" cy="14" rx="11" ry="5" transform="rotate(-24 124 14)" fill="#FFFFFF" fill-opacity="0.18"></ellipse><g fill="none" stroke="#000000" stroke-opacity="0.16" stroke-width="2.5" stroke-linecap="round"><path d="M108,24 C116,14 130,10 142,14"></path><path d="M114,34 C128,40 148,38 160,30"></path><path d="M146,10 C156,14 162,20 164,28"></path><path d="M126,8 C122,16 124,24 130,30"></path><path d="M138,18 C146,20 150,26 150,32"></path><path d="M116,22 C122,26 128,26 134,22"></path></g></g>
+<defs>
+<path d="M73,104 C70,58 98,34 132,34 C166,34 194,58 191,104 L185,104 C185,86 180,72 170,66 C158,60 144,59 134,62 L132,64 L130,62 C120,59 106,60 94,66 C84,72 79,86 79,104 Z" id="am-path-messybun-2" fill-rule="nonzero"></path>
+<linearGradient id="am-shade-messybun-2" x1="0" y1="0" x2="0" y2="1"><stop offset="0.35" stop-color="#000000" stop-opacity="0"></stop><stop offset="1" stop-color="#000000" stop-opacity="0.22"></stop></linearGradient>
+</defs>
+<mask id="am-mask-messybun-2" fill="white">
+<use xlink:href="#am-path-messybun-2"></use>
+</mask>
+<g id="$TO_REPLACE_WITH_HAIRS_COLOR_NAME" mask="url(#am-mask-messybun-2)" fill="$TO_REPLACE_WITH_HAIRS_COLOR">
+<g transform="translate(0.000000, 0.000000)" id="Color">
+<rect x="0" y="0" width="264" height="280"></rect>
+</g>
+</g>
+<use xlink:href="#am-path-messybun-2" fill="url(#am-shade-messybun-2)"></use>
+<g mask="url(#am-mask-messybun-2)"><ellipse cx="106" cy="50" rx="30" ry="14" transform="rotate(-24 106 50)" fill="#FFFFFF" fill-opacity="0.18"></ellipse><g fill="none" stroke="#000000" stroke-opacity="0.16" stroke-width="2.5" stroke-linecap="round"><path d="M124,42 C108,46 94,58 86,80"></path><path d="M140,42 C156,46 170,58 178,80"></path><path d="M112,60 C114,50 122,42 132,38"></path><path d="M152,60 C150,50 142,42 136,38"></path></g><path d="M132,36 L132,62" stroke="#000000" stroke-opacity="0.2" stroke-width="2.5" stroke-linecap="round" fill="none"></path></g>
+<defs>
+<path d="M98,66 C86,74 79,86 76,102 C74,116 75,128 79,140 C80,126 81,114 84,102 C87,90 92,80 102,70 Z M166,66 C178,74 185,86 188,102 C190,116 189,128 185,140 C184,126 183,114 180,102 C177,90 172,80 162,70 Z" id="am-path-messybun-3" fill-rule="nonzero"></path>
+<linearGradient id="am-shade-messybun-3" x1="0" y1="0" x2="0" y2="1"><stop offset="0.35" stop-color="#000000" stop-opacity="0"></stop><stop offset="1" stop-color="#000000" stop-opacity="0.22"></stop></linearGradient>
+</defs>
+<mask id="am-mask-messybun-3" fill="white">
+<use xlink:href="#am-path-messybun-3"></use>
+</mask>
+<g id="$TO_REPLACE_WITH_HAIRS_COLOR_NAME" mask="url(#am-mask-messybun-3)" fill="$TO_REPLACE_WITH_HAIRS_COLOR">
+<g transform="translate(0.000000, 0.000000)" id="Color">
+<rect x="0" y="0" width="264" height="280"></rect>
+</g>
+</g>
+<use xlink:href="#am-path-messybun-3" fill="url(#am-shade-messybun-3)"></use>
+<g mask="url(#am-mask-messybun-3)"><g fill="none" stroke="#000000" stroke-opacity="0.16" stroke-width="2.5" stroke-linecap="round"><path d="M90,76 C82,90 79,108 79,126"></path><path d="M174,76 C182,90 185,108 185,126"></path></g></g>
+<defs>
+<path d="M129,62 C110,62 94,70 86,84 C80,96 78,112 80,128 C82,142 88,152 96,160 C94,150 92,140 92,128 C92,112 92,100 97,89 C104,78 116,70 131,66 Z M135,62 C156,62 172,70 180,84 C186,96 188,114 186,130 C184,144 178,154 168,162 C171,151 173,141 173,129 C173,113 172,100 167,89 C160,78 149,71 133,66 Z" id="am-path-messybun-4" fill-rule="nonzero"></path>
+<linearGradient id="am-shade-messybun-4" x1="0" y1="0" x2="0" y2="1"><stop offset="0.35" stop-color="#000000" stop-opacity="0"></stop><stop offset="1" stop-color="#000000" stop-opacity="0.22"></stop></linearGradient>
+</defs>
+<mask id="am-mask-messybun-4" fill="white">
+<use xlink:href="#am-path-messybun-4"></use>
+</mask>
+<g id="$TO_REPLACE_WITH_HAIRS_COLOR_NAME" mask="url(#am-mask-messybun-4)" fill="$TO_REPLACE_WITH_HAIRS_COLOR">
+<g transform="translate(0.000000, 0.000000)" id="Color">
+<rect x="0" y="0" width="264" height="280"></rect>
+</g>
+</g>
+<use xlink:href="#am-path-messybun-4" fill="url(#am-shade-messybun-4)"></use>
+<g mask="url(#am-mask-messybun-4)"><g fill="none" stroke="#000000" stroke-opacity="0.16" stroke-width="2.5" stroke-linecap="round"><path d="M120,64 C102,68 90,84 86,104 C84,122 86,140 92,152"></path><path d="M144,64 C162,68 174,84 179,104 C181,122 178,142 172,154"></path></g><g fill="#FFFFFF" fill-opacity="0.16"><ellipse cx="96" cy="84" rx="4" ry="12" transform="rotate(35 96 84)"></ellipse><ellipse cx="168" cy="84" rx="4" ry="12" transform="rotate(-35 168 84)"></ellipse></g></g>
+<g fill="none" stroke="$TO_REPLACE_WITH_HAIRS_COLOR" stroke-width="2" stroke-linecap="round"><path d="M108,10 C102,4 96,10 92,5"></path><path d="M150,6 C156,3 160,8 166,5"></path><path d="M84,72 C78,76 74,72 70,78"></path><path d="M182,70 C188,72 192,68 196,74"></path></g></g>
+</g>
+"""),
   PencilBun("""
 <g id="Top" stroke-width="1" fill-rule="evenodd"><g id="HairStyles/PencilBun"><defs>
 <path d="M73,104 C71,62 98,31 132,31 C166,31 193,62 191,104 L185,104 C185,88 182,78 176,72 C164,64 150,61 132,61 C114,61 100,64 88,72 C82,78 79,88 79,104 Z" id="am-path-pencilbun-0" fill-rule="nonzero"></path>
